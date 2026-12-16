@@ -9,7 +9,7 @@ ThisBuild / description   := "Slick ZIO bindings for Scala 3"
 ThisBuild / versionScheme := Some("early-semver")
 
 val slickVersion      = "3.6.1"
-val zioVersion        = "2.1.27"
+val zioVersion        = "2.1.28"
 val zioPreludeVersion = "1.0.0-RC49"
 val h2Version         = "2.5.252"
 
